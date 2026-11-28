@@ -98,4 +98,128 @@ O alto custo inicial do equipamento nunca poderá ser diluído na grande quantid
 
 ---
 
-Respostas: (1-b), (2-a), (3-c), (4-d), (5-b), (6-e), (7-c), (8-e).
+Respostas:
+
+(Questão 1)
+
+Na engenharia de produção e automação industrial, generalizações absolutas como "sempre" tornam a afirmação incorreta. Nem todo projeto de automação tem como foco ou resultado o aumento do volume de produção, e uma automação mal planejada pode até mesmo gerar gargalos ou reduzir a eficiência se não for adequada ao produto.
+
+• (a) Correta: Ao substituir operadores humanos em tarefas perigosas, insalubres ou de alto risco ergonômico, a automação eleva significativamente a segurança operacional.
+
+• (b) Errada (Gabarito): O aumento da produção não ocorre em todos os casos. Muitas vezes, automatiza-se um processo exclusivamente para melhorar a precisão (qualidade), atender a normas de segurança ou realizar tarefas impossíveis manualmente, mantendo a mesma taxa de produção (ou até reduzindo-a em troca de maior rigor técnico).
+
+• (c) Correta: Na grande maioria das aplicações industriais, o uso de máquinas e sistemas automatizados eleva a produtividade e a taxa de produção em comparação ao trabalho manual.
+
+• (d) Correta: A implantação de sistemas automatizados exige um investimento inicial (CAPEX) elevado em equipamentos, sensores, programação e integração, aumentando o custo inicial de implementação em relação a um processo manual.
+
+• (e) Correta: A automação reduz a variabilidade humana e garante maior repetibilidade nas operações, elevando o padrão de qualidade e reduzindo o índice de refugos.
+
+(Questão 2)
+
+A automação industrial utiliza tecnologias mecânicas, elétricas, eletrônicas e computacionais para operar e controlar processos produtivos. Seu propósito central envolve garantir a padronização (conformidade/qualidade), aumentar a produtividade e elevar a segurança operacional.
+
+• (a) Verdadeira: Manter a conformidade dos produtos (repetibilidade e qualidade), otimizar a eficiência e garantir a segurança dos trabalhadores e equipamentos são objetivos fundamentais da automação industrial.
+
+• (b) Falsa: A automação nem sempre utiliza CLPs. Sistemas de 
+automação rígida (como cames mecânicos e engrenagens), circuitos a relés, microcontroladores dedicados e computadores industriais também são amplamente empregados.
+
+• (c) Falsa: Processos automatizados podem operar por meio de dispositivos analógicos, mecânicos, hidráulicos ou pneumáticos, sem depender exclusivamente de eletrônica digital.
+
+• (d) Falsa: Sistemas pneumáticos são apenas uma das tecnologias possíveis. A automação também utiliza atuadores e comandos elétricos, eletrônicos e hidráulicos.
+
+• (e) Falsa: A linguagem Ladder é apenas uma das formas de programar controladores (norma IEC 61131-3), existindo outras como Diagrama de Blocos de Funções (FBD), Texto Estruturado (ST), além de linguagens de programação de alto nível (como C++ e Python) em sistemas avançados.
+
+
+(Questão 3)
+
+A questão foi extraída diretamente do capítulo introdutório de Automação Industrial e Sistemas de Manufatura, de Mikell P. Groover (logo após a tabela apresentada na imagem, que também é conhecida como Lista de Fitts). A alternativa (c) reproduz corretamente a definição do autor sobre a autonomia das máquinas totalmente automatizadas.
+
+• (a) Incorreta: Embora os trabalhadores monitorem processos contínuos (como refinarias e usinas), eles intervêm sempre que ocorrem falhas, alarmes ou estímulos inesperados — justamente aproveitando o ponto forte humano descrito na primeira linha da tabela.
+
+• (b) Incorreta: O erro está no termo "sempre" no final da frase. Mesmo uma máquina totalmente automatizada não opera indefinidamente sem nenhuma intervenção humana.
+
+• (c) Correta: De acordo com Groover, uma máquina totalmente automatizada distingue-se pela capacidade de operar por longos períodos sem atenção humana, mas ainda requer assistência humana periódica (de tempos em tempos) para manutenção, reabastecimento de matéria-prima ou ajustes.
+
+• (d) Incorreta: Nem sempre existe uma distinção clara e rígida entre sistemas trabalhador-máquina e sistemas automatizados, pois muitos processos reais operam em níveis intermediários (como máquinas semiautomatizadas).
+
+• (e) Incorreta: Os sistemas trabalhador-máquina não são inviáveis; pelo contrário, são amplamente utilizados na indústria porque combinam a força e repetibilidade da máquina com a capacidade de adaptação e tomada de decisão do ser humano.
+
+
+(Questão 4)
+
+Na estrutura conceitual de Mikell P. Groover (Automação Industrial e Sistemas de Manufatura), um sistema de produção é definido como o conjunto de pessoas, equipamentos e procedimentos organizados para executar as operações de manufatura de uma empresa, dividindo-se exatamente nessas duas grandes categorias ou níveis.
+
+Divisão dos Sistemas de Produção
+
+• Instalações (Fábrica e Equipamentos): Correspondem ao nível físico e operacional da empresa. Incluem o edifício industrial, as máquinas de produção, os sistemas de movimentação de materiais, os equipamentos de inspeção e os sistemas computacionais que controlam as operações fabris.
+
+• Sistemas de Apoio à Produção: Correspondem aos procedimentos e pessoas usados pela empresa para gerenciar a produção e resolver problemas técnicos e logísticos. Envolvem atividades como engenharia de manufatura, planejamento e controle da produção (PCP) e controle de qualidade.
+
+Por que as outras estão incorretas?
+
+• (a), (b), (c) e (e): Referem-se a elementos específicos do nível de participação humana no trabalho (como ferramentas manuais, atenção periódica ou máquinas automatizadas) ou componentes isolados da operação, e não às duas macrocategorias que definem o sistema de produção como um todo.
+
+
+(Questão 5)
+
+O gráfico ilustra a relação inversa entre a variedade de produto (eixo vertical) e o volume da produção (eixo horizontal), dividindo os três tipos de automação industrial descritos por Groover.
+
+Relação entre o gráfico e as alternativas:
+
+• Automação rígida (canto inferior direito): O gráfico mostra que esse sistema atua em cenários de baixíssima variedade de produtos e altíssimo volume de produção (na faixa de dezenas de milhares a milhões de unidades). Isso confirma a letra (b), pois o equipamento é dedicado a uma única configuração para garantir altas taxas de produção e diluir o alto investimento inicial.
+
+• Automação flexível (região central): Ocupa a faixa intermediária tanto em volume de produção (em torno de 10.000 unidades) quanto em variedade de produtos, permitindo produção contínua de modelos parecidos sem perda de tempo de setup.
+
+• Automação programável (canto superior esquerdo): Atende à alta variedade de produtos em baixos volumes (de unidades individuais até poucas centenas), o que explica a produção em lotes e a necessidade de reprogramação.
+
+
+• (a) Incorreta: A automação programável caracteriza-se por baixas taxas de produção em comparação à automação rígida (devido ao tempo de reprogramação e troca de ferramentas) e possui alta adaptabilidade para a produção em lotes (médios volumes).
+
+• (b) Correta: Define com exatidão a automação rígida (ou fixa). A sequência de operações é determinada pela própria configuração física do equipamento, exigindo alto investimento inicial em máquinas dedicadas, mas garantindo altas taxas de produção e baixa flexibilidade.
+
+• (c) Incorreta: Contradiz as características da automação rígida ao afirmar que ela possui "baixo investimento inicial" e "baixas taxas de produção".
+
+• (d) Incorreta: A automação flexível exige alto investimento em sistemas com engenharia personalizada, oferece taxas de produção médias (contínuas) e possui alta flexibilidade para lidar com variações no projeto do produto, ao contrário do que afirma o final da opção.
+
+• (e) Incorreta: O alto custo inicial do equipamento na automação rígida é diluído na grande quantidade de unidades produzidas, o que justamente torna o custo unitário mais atrativo em comparação a outros métodos.
+
+(Questao 6)
+
+De acordo com a classificação dos sistemas de produção de Mikell P. Groover (Automação Industrial e Sistemas de Manufatura), as três categorias de participação humana dividem-se pelo nível de esforço físico e uso de energia externa (máquinas/motores) no processo.
+
+• (a) Verdadeira: Nos sistemas automatizados, o processo é executado integralmente por uma máquina sem a participação direta do trabalhador na operação em si, cabendo ao humano apenas o monitoramento ou manutenção.
+
+• (b) Verdadeira: Os sistemas de trabalho manual envolvem o trabalhador realizando tarefas utilizando apenas sua própria força física, podendo usar ferramentas manuais simples (como chaves de fenda ou martelos), mas sem energia motorizada.
+
+• (c) e (d) Verdadeiras (conceitualmente): Nos sistemas trabalhador-máquina (ou homem-máquina), há uma combinação em que o trabalhador humano opera e controla um equipamento motorizado (como um torno mecânico ou uma empilhadeira). (Nota: embora a banca tenha duplicado a ideia invertendo os termos nas letras C e D, a definição apresentada em ambas está correta conforme a teoria).
+
+• (e) Falsa: A definição está incorreta porque o trabalho manual é caracterizado exatamente pela ausência de ferramentas motorizadas. Quando há o uso de equipamentos ou ferramentas motorizadas operadas por uma pessoa, o sistema deixa de ser manual e passa a ser um sistema trabalhador-máquina.
+
+(Questão 7)
+
+Seguindo a obra de Mikell P. Groover (Automação Industrial e Sistemas de Manufatura), quando o ciclo de vida de um produto é longo, a automação (especialmente a rígida) torna-se altamente justificável, pois há tempo suficiente para diluir o alto investimento inicial em máquinas e equipamentos.
+
+• (a) Verdadeira: O trabalho manual oferece grande flexibilidade para aumentar ou reduzir a produção rapidamente diante de oscilações sazonais ou altos e baixos na demanda, sem deixar máquinas caras ociosas.
+
+• (b) Verdadeira: Tarefas complexas que exigem destreza manual fina, coordenação olho-mão avançada ou julgamento sensorial humano são muitas vezes difíceis ou inviáveis de automatizar tecnologicamente.
+
+• (c) Falsa: Um ciclo de vida longo favorece o investimento em automação, e não o trabalho manual. O trabalho manual é adotado justamente quando não há tempo hábil para recuperar o capital investido em equipamentos automatizados.
+
+• (d) Verdadeira: Se o produto tem um ciclo de vida curto (como itens sazonais ou de moda), o trabalho manual evita o gasto com projetos e construção de máquinas dedicadas que logo ficariam obsoletas.
+
+• (e) Verdadeira: Do ponto de vista econômico, em regiões onde o custo da mão de obra é muito baixo, o retorno financeiro (payback) da compra e manutenção de robôs ou linhas automatizadas torna-se inviável.
+
+
+(Questão 8)
+
+Na engenharia de manufatura (também baseada nos princípios de Mikell P. Groover), a melhoria da qualidade do produto e a redução da variabilidade são, na verdade, algumas das principais vantagens da automação. Portanto, afirmar que o objetivo é "não melhorar a qualidade" vai diretamente contra os fundamentos da área.
+
+• (a) É uma razão: Alguns processos exigem altíssima precisão, miniaturização ou força que ultrapassam a capacidade física humana (como a fabricação de circuitos integrados).
+
+• (b) É uma razão: A automação retira o operador de ambientes perigosos, insalubres ou de tarefas repetitivas que causam lesões, aumentando a segurança no trabalho.
+
+• (c) É uma razão: Máquinas operam de forma contínua e em velocidades muito superiores às humanas, reduzindo o tempo de ciclo e o lead time de fabricação.
+
+• (d) É uma razão: Substituir operações manuais repetitivas por sistemas automatizados reduz os custos diretos e indiretos com mão de obra no longo prazo.
+
+• (e) Não é uma razão (Gabarito): Sistemas automatizados mantêm uma repetibilidade muito maior que o trabalho manual, o que resulta em maior conformidade e melhoria na qualidade final das peças, diminuindo taxas de refugo.
