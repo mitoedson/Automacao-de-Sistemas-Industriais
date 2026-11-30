@@ -53,7 +53,7 @@ Um gestor precisa analisar qual a melhor opção de controlador para utilizaçã
 
 (a) Os Os Safe PLCs frequentemente alcançam SIL 3.
 
-(b) Os Safe PLCs em geral possuem Auto- diagnostico completo para minimizar falhas perigosas não detectadas.
+(b) Os Safe PLCs em geral possuem Auto-diagnóstico completo para minimizar falhas perigosas não detectadas.
 
 (c) Os Safe PLCs não colaboram para melhorar o controle de um processo, apenas para tornar o processo mais seguro e disponível.
 
@@ -136,8 +136,8 @@ Análise das demais (verdadeiras):
 
 ### Questão 6
 
-(a) A diferença arquitetural fundamental está na distribuição do processamento. No CLP, a lógica é executada em uma CPU central, e as remotas de I/O apenas coletam e enviam sinais. No SDCD, o processamento é distribuído entre vários controladores (estações de processo) interligados por rede, de modo que a falha ou a manutenção de um nó não paralisa os demais, e a base de dados e a IHM são integradas ao sistema.<br>
+(a) Verdadeiro: No CLP, toda a inteligência e o processamento da lógica ficam concentrados em uma única unidade central (CPU). Mesmo que existam entradas e saídas (I/Os) remotas espalhadas pela planta, elas apenas enviam dados para a CPU central processar. Já no SDCD, o processamento é descentralizado e dividido entre várias estações de controle autônomas distribuídas pela fábrica, aumentando a confiabilidade e facilitando a gestão de processos contínuos e complexos.<br>
 (b) Falsa: CLPs também possuem versões redundantes (CPU, fonte e rede redundantes), então a redundância não é exclusiva do SDCD.<br>
 (c) Falsa: o SDCD é, em geral, mais caro que o CLP, não mais barato, e seu hardware é robusto, de nível industrial.<br>
-(d) Verdadeira como afirmação, mas não é diferença: é uma característica comum aos dois, e a pergunta pede o que os distingue.<br>
-(e) Falsa: a troca de cartões a quente (hot swap) também existe em CLPs de médio e grande porte, portanto não é exclusiva do SDCD.
+(d) Falsa: Embora a afirmação seja tecnicamente verdadeira para muitos equipamentos modernos, ela aponta uma semelhança, e não a principal diferença solicitada no enunciado.<br>
+(e) Falsa: Diversos modelos de CLPs modulares modernos também permitem a troca de cartões com o sistema energizado (hot-swap).
