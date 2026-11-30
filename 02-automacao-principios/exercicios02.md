@@ -110,4 +110,45 @@ D. Layout por produto
 
 ---
 
-Respostas: (1-a), (2-d), (3-c).
+## Respostas: 
+
+### Questão 1 
+Os arranjos físicos (layouts) representados na figura são, respectivamente: (a) Posicional (ou de posição fixa), (b) Por processo (ou funcional), (c) Celular e (d) Por produto (ou em linha).
+Abaixo está o detalhamento de cada um deles:
+
+• (a) Layout Posicional (ou de Posição Fixa): O produto (como um navio ou avião) permanece parado devido ao seu grande porte ou peso. Os trabalhadores, materiais e equipamentos móveis deslocam-se até ele para realizar a montagem.
+
+• (b) Layout por Processo (ou Funcional): Máquinas e equipamentos semelhantes são agrupados em setores específicos (como fresadoras juntas, tornos juntos). O produto percorre diferentes departamentos de acordo com as etapas necessárias.
+
+• (c) Layout Celular: Diferentes máquinas são agrupadas em uma única célula (geralmente em formato de "U") dedicada a produzir uma família de produtos semelhantes, otimizando o fluxo de trabalho e a movimentação do operador.
+
+• (d) Layout por Produto (ou em Linha): As estações de trabalho e máquinas são dispostas na sequência exata das operações de montagem, formando uma linha contínua por onde o produto flui (típico de linhas de produção em massa).
+
+Resp.: (a)
+
+### Questão 2
+
+• (a) Correta: Resume perfeitamente o objetivo do método (que pode dispensar a automação após a simplificação) e lista corretamente as 10 estratégias de automação propostas por Mikell Groover na literatura de sistemas de manufatura.
+
+• (b) Correta: Descreve fielmente a primeira etapa (Understand), focada no mapeamento completo de entradas, saídas, agregação de valor e sequência operacional.
+
+• (c) Correta: Define corretamente a terceira etapa (Automate), que só deve ser avaliada depois que o fluxo estiver enxuto e simplificado (para evitar automatizar desperdícios).
+
+• (d) Falsa: A afirmação está errada porque diz que a aplicação do princípio USA "nunca leva à conclusão que a automação é desnecessária". Na verdade, ocorre exatamente o oposto: após compreender e simplificar o processo, muitas vezes descobre-se que os ganhos obtidos apenas com a simplificação já são suficientes, tornando a automação desnecessária ou financeiramente inviável (conforme mencionado corretamente na própria alternativa a).
+
+• (e) Correta: Explica adequadamente a segunda etapa (Simplify), que utiliza questionamentos críticos para eliminar etapas sem valor agregado antes de qualquer investimento em tecnologia.
+
+
+### Questão 3
+
+Os tipos de instalações (layouts) indicados pelas letras na figura são, respectivamente, Layout de posição fixa, Layout por processo, Layout celular e Layout por produto.
+
+Essa representação é clássica na engenharia de produção e manufatura (baseada na obra de Mikell Groover), relacionando o volume de produção com a variedade de produtos:
+
+• A — Layout de posição fixa. Utilizado na produção por encomenda para itens de grande porte, complexos ou únicos (como navios, aeronaves e máquinas pesadas), nos quais o produto permanece parado e os trabalhadores e equipamentos vão até ele.
+
+• B — Layout por processo. Também chamado de funcional, agrupa máquinas e operações semelhantes em departamentos específicos, atendendo desde a produção por encomenda e produtos em lote até a produção em quantidade (peças individuais em máquinas padrão).
+
+• C — Layout celular. Aplicado na manufatura celular, organiza máquinas diferentes em pequenas células dedicadas a produzir famílias de peças com características ou rotas de processamento semelhantes.
+
+• D — Layout por produto. Usado nas linhas de fluxo da produção em massa, dispõe as estações de trabalho e máquinas em uma sequência linear fixa para fabricar grandes volumes de produtos altamente padronizados.

@@ -44,6 +44,7 @@ motorizado, tal como uma máquina‑ferramenta ou outra máquina de produção. 
 ### Questão 5 - Dado o gráfico abaixo é correto afirmar que:
 
 ![alt text](image-1.png)
+
 (a) Automação programável. Nesse tipo de automação, o equipamento de produção é projetado com a capacidade
 de modificar a sequência de operações de modo a acomodar diferentes configurações de produtos. A sequência de operações é controlada por um programa, um conjunto de instruções codificado de maneira que possa ser lido e interpretado pelo sistema. Novos programas podem ser preparados e inseridos nos equipamentos para fabricaremnovos produtos. Algumas das características da automação programável incluem:<br>
 (1) alto investimento em equipamentos de propósito geral;<br>
@@ -96,12 +97,10 @@ O alto custo inicial do equipamento nunca poderá ser diluído na grande quantid
 (e) Não melhorar a qualidade do produto
 
 
----
 
-Respostas:
+## Respostas:
 
-(Questão 1)
-
+### Questão 1
 Na engenharia de produção e automação industrial, generalizações absolutas como "sempre" tornam a afirmação incorreta. Nem todo projeto de automação tem como foco ou resultado o aumento do volume de produção, e uma automação mal planejada pode até mesmo gerar gargalos ou reduzir a eficiência se não for adequada ao produto.
 
 • (a) Correta: Ao substituir operadores humanos em tarefas perigosas, insalubres ou de alto risco ergonômico, a automação eleva significativamente a segurança operacional.
@@ -114,7 +113,7 @@ Na engenharia de produção e automação industrial, generalizações absolutas
 
 • (e) Correta: A automação reduz a variabilidade humana e garante maior repetibilidade nas operações, elevando o padrão de qualidade e reduzindo o índice de refugos.
 
-(Questão 2)
+### Questão 2
 
 A automação industrial utiliza tecnologias mecânicas, elétricas, eletrônicas e computacionais para operar e controlar processos produtivos. Seu propósito central envolve garantir a padronização (conformidade/qualidade), aumentar a produtividade e elevar a segurança operacional.
 
@@ -130,7 +129,7 @@ automação rígida (como cames mecânicos e engrenagens), circuitos a relés, m
 • (e) Falsa: A linguagem Ladder é apenas uma das formas de programar controladores (norma IEC 61131-3), existindo outras como Diagrama de Blocos de Funções (FBD), Texto Estruturado (ST), além de linguagens de programação de alto nível (como C++ e Python) em sistemas avançados.
 
 
-(Questão 3)
+### Questão 3
 
 A questão foi extraída diretamente do capítulo introdutório de Automação Industrial e Sistemas de Manufatura, de Mikell P. Groover (logo após a tabela apresentada na imagem, que também é conhecida como Lista de Fitts). A alternativa (c) reproduz corretamente a definição do autor sobre a autonomia das máquinas totalmente automatizadas.
 
@@ -144,8 +143,7 @@ A questão foi extraída diretamente do capítulo introdutório de Automação I
 
 • (e) Incorreta: Os sistemas trabalhador-máquina não são inviáveis; pelo contrário, são amplamente utilizados na indústria porque combinam a força e repetibilidade da máquina com a capacidade de adaptação e tomada de decisão do ser humano.
 
-
-(Questão 4)
+### Questão 4
 
 Na estrutura conceitual de Mikell P. Groover (Automação Industrial e Sistemas de Manufatura), um sistema de produção é definido como o conjunto de pessoas, equipamentos e procedimentos organizados para executar as operações de manufatura de uma empresa, dividindo-se exatamente nessas duas grandes categorias ou níveis.
 
@@ -159,8 +157,7 @@ Por que as outras estão incorretas?
 
 • (a), (b), (c) e (e): Referem-se a elementos específicos do nível de participação humana no trabalho (como ferramentas manuais, atenção periódica ou máquinas automatizadas) ou componentes isolados da operação, e não às duas macrocategorias que definem o sistema de produção como um todo.
 
-
-(Questão 5)
+### Questão 5
 
 O gráfico ilustra a relação inversa entre a variedade de produto (eixo vertical) e o volume da produção (eixo horizontal), dividindo os três tipos de automação industrial descritos por Groover.
 
@@ -183,7 +180,7 @@ Relação entre o gráfico e as alternativas:
 
 • (e) Incorreta: O alto custo inicial do equipamento na automação rígida é diluído na grande quantidade de unidades produzidas, o que justamente torna o custo unitário mais atrativo em comparação a outros métodos.
 
-(Questao 6)
+### Questão 6
 
 De acordo com a classificação dos sistemas de produção de Mikell P. Groover (Automação Industrial e Sistemas de Manufatura), as três categorias de participação humana dividem-se pelo nível de esforço físico e uso de energia externa (máquinas/motores) no processo.
 
@@ -195,7 +192,7 @@ De acordo com a classificação dos sistemas de produção de Mikell P. Groover 
 
 • (e) Falsa: A definição está incorreta porque o trabalho manual é caracterizado exatamente pela ausência de ferramentas motorizadas. Quando há o uso de equipamentos ou ferramentas motorizadas operadas por uma pessoa, o sistema deixa de ser manual e passa a ser um sistema trabalhador-máquina.
 
-(Questão 7)
+### Questão 7
 
 Seguindo a obra de Mikell P. Groover (Automação Industrial e Sistemas de Manufatura), quando o ciclo de vida de um produto é longo, a automação (especialmente a rígida) torna-se altamente justificável, pois há tempo suficiente para diluir o alto investimento inicial em máquinas e equipamentos.
 
@@ -210,7 +207,7 @@ Seguindo a obra de Mikell P. Groover (Automação Industrial e Sistemas de Manuf
 • (e) Verdadeira: Do ponto de vista econômico, em regiões onde o custo da mão de obra é muito baixo, o retorno financeiro (payback) da compra e manutenção de robôs ou linhas automatizadas torna-se inviável.
 
 
-(Questão 8)
+### Questão 8
 
 Na engenharia de manufatura (também baseada nos princípios de Mikell P. Groover), a melhoria da qualidade do produto e a redução da variabilidade são, na verdade, algumas das principais vantagens da automação. Portanto, afirmar que o objetivo é "não melhorar a qualidade" vai diretamente contra os fundamentos da área.
 
