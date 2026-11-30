@@ -384,11 +384,9 @@ d) Sistemas supervisórios não podem ser usados para visualizar sistemas elétr
 e) Sistemas supervisórios frequentemente, fornecem uma “base” a onde os dados são gerados, esses dados podem em sequencia serem aproveitados por sistemas MES.
 
 
----
+## Respostas
 
-Respostas:
-
-(1)<br>
+### Questão 01<br>
 A alternativa errada é a (d). Na pirâmide da imagem, o Nível 2 corresponde à Célula, ou seja, à supervisão e coordenação de um conjunto de máquinas (IHMs, SCADA, coordenação de linha). O “Gerenciamento Corporativo através de sistemas como ERP” pertence ao Nível 5 (Empresa), no topo da pirâmide. A alternativa atribui a função do Nível 5 ao Nível 2.
 
 As demais estão corretas:
@@ -424,7 +422,7 @@ Topo (níveis 4 e 5): foco no negócio, com planejamento, decisões e estratégi
 Observação: a divisão exata dos níveis 2, 3 e 4 pode variar um pouco entre autores e livros (alguns modelos usam apenas 4 ou 5 camadas, como a ISA-95). Para a prova, vale seguir a nomenclatura da imagem e do material da sua disciplina.
 
 
-(2)<br>
+### Questão 02<br>
 a) A definição de sistema automatizado está certa, mas a última frase é falsa. Na prática, a distinção entre sistemas trabalhador-máquina e sistemas automatizados nem sempre é clara, porque existem casos intermediários, em que o humano ainda participa de alguma forma.<br>
 b) O erro está em dizer que os trabalhadores “nunca intervêm”. Eles estão presentes justamente para monitorar e intervir quando necessário (ajustes, falhas, emergências).<br>
 c) está de acordo com essa definição: a máquina opera por longos períodos sem atenção humana, mas precisa dela de tempos em tempos para continuar funcionando corretamente. Isso não é uma contradição, como eu havia dito. É justamente a ideia de “períodos longos” em oposição a “sempre”.<br>
@@ -435,7 +433,7 @@ e) Dizer que os sistemas trabalhador-máquina são “totalmente inviáveis” �
 Observação sobre a tabela: ela serve de apoio ao raciocínio, mostrando que humanos são melhores em adaptação, abstração e decisões com dados incompletos, e máquinas em repetição, força, armazenamento de dados e rapidez em cálculos. Por isso nem tudo deve ser automatizado, e muitos sistemas combinam as duas coisas.
 
 
-(3)<br>
+### Questão 03<br>
 Alternativa A (Correta): As saídas digitais (ou discretas) operam fundamentalmente em dois estados binários (ligada/acionada ou desligada/desacionada) e representam a maior parte das aplicações industriais em controladores lógicos programáveis para acionamento de contatores, solenóides, lâmpadas e sinalizadores simples.
 
 Alternativa B (Incorreta): A tensão de saída não é necessariamente idêntica à alimentação do CLP. No caso de saídas a relé, por exemplo, o circuito de saída atua como uma chave seca, permitindo comutar tensões alternadas (CA) ou contínuas (CC) externas e diferentes da tensão de alimentação da CPU.
@@ -446,7 +444,7 @@ Alternativa D (Incorreta): Estratégias de controle proporcional (como malhas PI
 
 Alternativa E (Incorreta): As saídas a transistor, amplamente utilizadas, operam justamente com corrente contínua (CC).
 
-(4)<br>
+### Questão 04<br>
 A alternativa errada em relação aos usos e características dos SDCDs (Sistemas Digitais de Controle Distribuído) costuma gerar dúvida, mas vamos analisar o papel principal de cada sistema:
 
 Os SDCDs são primariamente concebidos e aplicados em processos contínuos e complexos em larga escala (como refinarias de petróleo, indústrias petroquímicas e químicas), com forte atuação em controle regulatório (malhas PID) e supervisão integrada.
@@ -455,7 +453,7 @@ Embora modernos SDCDs consigam gerenciar lógicas e sequências, o controle crí
 
 Portanto, a alternativa incorreta ou menos adequada conceitualmente no contexto de separação clássica de funções (onde o CLP/SIS lida prioritariamente com intertravamentos de segurança e o SDCD com o controle de processo contínuo) é a a) Os SDCDs são muito utilizados em controle de intertravamentos (ou quando comparados à exclusividade dos CLPs para lógicas de intertravamento de segurança).
 
-(5)<br>
+### Questão 05<br>
 a) A própria definição de SDCD baseia-se na distribuição do processamento e controle pelo campo.
 
 b) Sistemas de grande porte permitem a substituição de módulos de E/S (cartões) "a quente" (hot-swapping) sem desenergizar o sistema ou parar a planta.
@@ -466,7 +464,7 @@ d) Grandes fabricantes de SDCD (como Emerson, Yokogawa, ABB, Honeywell, Siemens)
 
 e) Os SDCDs são exatamente os sistemas indicados para automação industrial de grande porte (refinarias, petroquímicas, siderúrgicas, etc.).
 
-(6)<br>
+### Questão 06<br>
 Como a pergunta pede para identificar a alternativa errada (ou dependendo do contexto da questão de múltipla escolha que costuma aparecer em provas de automação), vamos avaliar as afirmações comuns sobre esse tema:
 
 a) Os sensores indutivos não são adequados para detectar objetos plásticos: Verdadeiro. Sensores indutivos operam por campo eletromagnético e respondem exclusivamente a materiais metálicos, logo não detectam plástico de forma direta.
@@ -479,7 +477,7 @@ d) Os sensores controlam processos automatizados: Verdadeiro em termos gerais de
 
 e) Os sensores capacitivos podem detectar metais ou dielétricos: Verdadeiro. Eles detectam tanto materiais condutivos (metais) quanto isolantes/dielétricos (plásticos, líquidos, etc.).
 
-(7)<br>
+### Questão 07<br>
 Por que os Reed Switches? O enunciado destaca que a esteira possui ímãs presos para auxiliar na medição da velocidade. O Reed Switch é um sensor de proximidade magnético composto por lâminas ferromagnéticas seladas em uma ampola de vidro, que se fecham na presença de um campo magnético (como o gerado pelos ímãs fixados na esteira). Além disso, por serem hermeticamente fechados, funcionam muito bem em ambientes com presença de poeira.
 
 ![alt text](image-6.png)
@@ -495,7 +493,7 @@ c) Ópticos: São severamente prejudicados pelo acúmulo de poeira característi
 e) De contato: Sofrem desgaste mecânico acelerado e atrito constante com uma esteira em movimento, tornando-se inviáveis a longo prazo.
 
 
-(8)<br>
+### Questão 08<br>
 Por que a chave mecânica de contato não é um atuador? Uma chave mecânica de contato (como uma botoeira ou uma chave fim de curso) é um dispositivo de entrada (sensor ou comando), ou seja, ela é acionada fisicamente para enviar um sinal elétrico para o sistema de controle. Ela não realiza nenhuma ação física no processo a partir de um sinal de comando.
 
 Por que as outras alternativas são atuadores ou elementos de acionamento/controle final?
@@ -506,7 +504,7 @@ b) Inversor de frequência: Atua diretamente no controle de velocidade e torque 
 
 d) Motor elétrico: É o atuador eletromecânico mais clássico da automação, convertendo energia elétrica em movimento mecânico.
 
-(9)<br>
+### Questão 09<br>
 Por que a alternativa A está correta? Os encoders (codificadores rotativos ou lineares) são transdutores amplamente utilizados na automação industrial para converter o movimento mecânico em sinais elétricos. Ao contarem os pulsos do disco perfurado (ou magnético) acoplado a um eixo, eles permitem determinar com alta precisão tanto a posição (quantas voltas ou fração de volta o eixo deu) quanto a velocidade (a frequência com que os pulsos são gerados ao longo do tempo).
 
 Por que as outras alternativas estão incorretas?
@@ -517,7 +515,7 @@ d) São extremamente úteis e vitais no controle de elevadores, pontes rolantes 
 
 e) Embora utilizem leitura óptica ou magnética sem contato físico direto no disco, eles exigem acoplamento mecânico rígido ou flexível ao eixo cuja rotação desejam medir.
 
-(10)<br>
+### Questão 10<br>
 De acordo com a literatura clássica de sistemas de manufatura e automação (como os conceitos de Mikell P. Groover), os sistemas de produção industriais são amplamente divididos em duas categorias principais:
 
 Instalações (Facilities): Incluem a fábrica física, o equipamento de produção, as ferramentas, o manuseio de materiais e o leiaute físico onde os processos ocorrem.
@@ -525,17 +523,17 @@ Instalações (Facilities): Incluem a fábrica física, o equipamento de produç
 Sistemas de Apoio à Produção (Manufacturing Support Systems): São os procedimentos, softwares e sistemas corporativos utilizados pela empresa para gerenciar a produção, planejar o controle de estoque, projetar produtos e garantir a qualidade.
 
 
-(11)<br>
+### Questão 11<br>
 A alternativa correta é a b):<br>
 A) Layout de posição fixa (associado à produção por encomenda, com baixa quantidade e alta variedade)<br>
 B) Layout por processo (associado à produção em lote e variedade intermediária)<br>
 C) Layout celular (associado à manufatura celular) <br>
 D) Layout por produto (associado à linha de fluxo / produção em massa com grande volume e baixa variedade) 
 
-(12)<br>
+### Questão 12<br>
 Por que a alternativa C está correta? A automação rígida (também conhecida como automação fixa) caracteriza-se por ser aplicada em grandes volumes de produção com baixa variedade de produtos. Devido à sua construção específica para uma tarefa única, ela exige um alto investimento inicial em equipamentos com engenharia personalizada, proporciona altas taxas de produção e apresenta inflexibilidade para alterar o tipo de produto fabricado. A alternativa (a) erra ao afirmar que há um "baixo investimento inicial", enquanto a alternativa (c) corrige para "alto investimento inicial", alinhando-se perfeitamente com a teoria clássica de automação industrial de Mikell P. Groover
 
-(13)<br>
+### Questão 13<br>
 (a) Layout de posição fixa (o produto principal permanece estático, como a construção de um navio ou aeronave, enquanto os trabalhadores e equipamentos se deslocam até ele).   
 
 (b) Layout por processo (as máquinas e estações de trabalho são agrupadas por função ou tipo de processo similar).   
@@ -545,12 +543,12 @@ Por que a alternativa C está correta? A automação rígida (também conhecida 
 (d) Layout por produto (as máquinas e estações são dispostas em linha sequencial, típica de linhas de montagem em massa ou esteiras).
 
 
-(14)<br>
+### Questão 14<br>
 Por que a alternativa C está incorreta (falsa)? Nos sistemas de trabalho manual puramente manuais, o trabalhador executa as tarefas utilizando as próprias mãos ou apenas ferramentas manuais simples (como chaves de fenda, martelos, etc.), sem a necessidade ou o uso de ferramentas motorizadas. A alternativa e descreve corretamente essa categoria ao mencionar o uso opcional apenas de ferramentas manuais.
 
 As demais alternativas (a, b, d e e) descrevem corretamente as categorias clássicas de participação humana nos sistemas de produção (trabalho manual, sistemas trabalhador-máquina e sistemas automatizados).
 
-(15)<br>
+### Questão 15<br>
 Alternativa E (Correta): Na pirâmide de automação industrial (baseada no modelo ISA-95), o MES (Manufacturing Execution System) situa-se exatamente no Nível 3, atuando na gestão, supervisão e execução da produção no chão de fábrica, fazendo a ponte entre o nível de controle/supervisão (Níveis 1 e 2) e o planejamento corporativo (Nível 4).
 
 Por que as outras alternativas estão incorretas?
@@ -559,7 +557,7 @@ a e b) O MES é um sistema de software de gestão e execução de manufatura, e 
 
 c e d) O Nível 4 da pirâmide é tipicamente ocupado pelos sistemas de gestão empresarial, como o ERP (Enterprise Resource Planning), voltados ao planejamento corporativo e global da empresa, e não ao MES.
 
-(16)<br>
+### Questão 16<br>
 Por que a alternativa D está correta (sendo a "não razão")? Um dos principais objetivos e vantagens de se investir em automação industrial é justamente melhorar e padronizar a qualidade do produto, reduzindo erros humanos, retrabalho e variações dimensionais ou de processo. Portanto, "não melhorar a qualidade" é o oposto do que a automação busca proporcionar.
 
 Por que as outras alternativas são razões reais para investir em automação?
@@ -572,7 +570,7 @@ c) Permite a execução de tarefas que exigem precisão microscópica, manipula�
 
 e) Reduz custos operacionais relacionados à mão de obra direta e a perdas de materiais.
 
-(17)<br>
+### Questão 17<br>
 Nível A: Representa o Nível de Trip (ou intertravamento de segurança). É a barreira crítica onde o Sistema de Segurança é acionado para realizar o ShutDown (desligamento de emergência) da planta para evitar danos graves.   
 
 Nível B: Corresponde ao Nível alto de alarme, onde o processo entra em valores anormais e a operação humana atua corretivamente para tentar estabilizar o sistema antes que atinja o nível de segurança.   
@@ -583,7 +581,7 @@ Níveis C e D: Estão na faixa verde do DCS (Sistema de Controle Distribuído), 
 Checklist Abrangente para a Qualificação de Camadas de Proteção Independentes (IPLs) de Acordo com a IEC 61511 e os Princípios LOPA
 
 
-(18)<br>
+### Questão 18<br>
 Por que a alternativa A é falsa? Os Safe PLCs (Controladores Lógicos Programáveis de Segurança) podem ser programados em linguagens padrão da norma IEC 61131-3, incluindo a linguagem Ladder (com instruções e blocos de função certificados para segurança) e Diagrama de Blocos Funcionais (FBD). Portanto, a afirmação de que eles "nunca" são programados em ladder está incorreta.
 
 Por que as outras alternativas são verdadeiras?
@@ -594,7 +592,7 @@ d: Atendem rigorosos padrões de segurança funcional (como IEC 61508 / ISO 1384
 
 e: Focam estritamente em funções de intertravamento e proteção de segurança da máquina/processo, separando o controle básico de processo do sistema de segurança dedicado.
 
-(19)<br>
+### Questão 19<br>
 Por que a alternativa A está incorreta? Os painéis sinópticos tradicionais (compostos por mímicos físicos, lâmpadas e fiação dedicada) são conhecidos justamente por serem pouco flexíveis (ou rígidos). Qualquer alteração, expansão ou modificação no processo industrial exige reconfiguração física, troca de placas e reFiação, o que contrasta com a flexibilidade dos softwares de supervisão e IHMs modernos.
 
 Por que as demais estão corretas?
@@ -608,7 +606,7 @@ d) Exigem imensa quantidade de cabos físicos devido ao sinal individual de cada
 e) IHMs e sistemas supervisórios (SCADA) substituíram amplamente os painéis sinópticos físicos devido à facilidade de alteração de telas, redes de comunicação e armazenamento de dados.
 
 
-(20)<br>
+### Questão 20<br>
 Por que a alternativa D está incorreta (falsa)? Os sistemas supervisórios (como o SCADA) são amplamente e frequentemente utilizados para monitorar e visualizar sistemas elétricos (subestações, redes de distribuição de energia, painéis elétricos, geração distribuída, etc.). Afirmar que eles não podem ser usados para essa finalidade está totalmente errado.
 
 Por que as outras alternativas estão corretas?
