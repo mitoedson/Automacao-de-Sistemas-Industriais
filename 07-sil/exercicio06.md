@@ -74,12 +74,11 @@ Um gestor precisa analisar qual a melhor opção de controlador para utilizaçã
 
 (e) Saque dos cartões “a quente”, ou seja pode-se trocar cartões do SDCD sem desliga-lo enquanto não é possível fazer isso em um CLP.
 
----
 
-Respostas:
+## Respostas
 
+### Questão 1
 
-(1)
 a. Os SDCDs se caracterizam pela robustez e por possuir software de supervisão incorporado: Correto. Os SDCDs foram concebidos para alta confiabilidade industrial e já integram de fábrica ferramentas de supervisão (HMI/SCADA).<br>
 b. Os SDCDs são muito utilizados em processos petroquímicos: Correto. Refinarias, indústrias químicas e petroquímicas são o habitat clássico dos SDCDs devido à grande quantidade de malhas contínuas.<br>
 c. Os SDCDs são muito utilizados em controle regulatório: Correto. A principal função de um SDCD é o controle regulatório de processos contínuos (como controle de vazão, pressão, temperatura através de malhas PID).<br>   
@@ -87,14 +86,15 @@ d. Os SDCDs possuem redundância quase sempre: Correto. Para garantir a altíssi
 e. Os SDCDs são muito utilizados em controle de intertravamentos: Incorreto / Menos adequado (em termos conceituais de projeto puro). Embora os SDCDs modernos consigam executar pequenas lógicas e intertravamentos de processo básicos, os intertravamentos de segurança críticos (como sistemas de desligamento de emergência — ESD e SIS) são tradicionalmente e por norma técnica segregados e atribuídos a CLPs de Segurança (Safety PLCs), pois exigem tempos de resposta determinísticos rápidos e certificações de Nível de Integridade de Segurança (SIL) estritos separados do sistema básico de controle de processos (BPCS).
 
 
-(2)
+### Questão 2
+
 (a) Os SDCDs permitem troca de cartões “a quente”: Correta. A capacidade de substituição de módulos de E/S sem desligar o sistema (hot-swapping) é um recurso padrão em SDCDs para garantir alta disponibilidade.<br>
 (b) Os SDCDs permitem automações de muito grande porte: Correta. Eles são nativamente arquitetados para gerenciar milhares de pontos de I/O em plantas industriais gigantescas, como refinarias e indústrias petroquímicas.<br>
 (c) Os SDCDs se comunicam facilmente com instrumentos de campo pois muitas vezes os fabricantes de SDCDs também fabricam instrumentos: Correta. Grandes fornecedores globais de SDCD (como Emerson, Yokogawa, ABB, Siemens) também desenvolvem linhas completas de instrumentação de campo, facilitando a integração via protocolos de comunicação industriais.<br>
 (d) Os SDCDs são mais rápidos que CLPs — Incorreta. Os CLPs (Controladores Lógicos Programáveis) foram projetados especificamente para controle discreto, sequencial e de alta velocidade (com tempos de varredura ou scan times na ordem de milissegundos). Já os SDCDs priorizam a robustez, a coordenação de planta inteira e o controle regulatório contínuo de centenas ou milhares de malhas (como PID), operando com ciclos de varredura mais amplos ou blocos orientados a processos, não sendo focados em velocidade bruta de processamento lógico comparada aos CLPs.<br>
 (e) Os SDCDs possuem filosofia de controle distribuído: Correta. Essa é a própria definição arquitetural do sistema, onde o processamento de controle é descentralizado em vários controladores espalhados pela planta, em vez de centralizado em um único ponto. 
 
-(3)
+### Questão 3
 A planta de TNT combina energia química elevada, reações nitrantes exotérmicas e produto explosivo, de modo que as consequências de uma falha são catastróficas. Como a planta é composta principalmente por intertravamentos, a função central do sistema é a de um SIS (Sistema Instrumentado de Segurança): detectar desvios e levar o processo a estado seguro de forma rápida, determinística e com probabilidade de falha na demanda (PFD) compatível com o SIL exigido pela análise de risco (LOPA/HAZOP, IEC 61511). Segundo a IEC 61511, esse sistema deve ser independente da camada de controle (BPCS).
 
 **Análise de cada opção**
@@ -112,7 +112,9 @@ A planta de TNT combina energia química elevada, reações nitrantes exotérmic
 Em uma planta de TNT dominada por intertravamentos, o critério decisivo é a integridade de segurança, e não o custo inicial nem a capacidade de controle regulatório. O sobrecusto do SAFE-PLC (R$ 1.000.000 contra R$ 200.000 do CLP SIL 2) é pequeno frente ao custo humano, ambiental e patrimonial de uma explosão, além de reduzir o risco residual a níveis toleráveis. O SIL final de cada função deve ser confirmado pela análise de risco.
 
 
-(4)Análise Detalhada dos Níveis na Figura:
+### Questão 4
+
+Análise Detalhada dos Níveis na Figura:
 
 Nível A — Nível de Trip (ou Nível de Desarme / Intertravamento de Segurança):Fica na faixa do Sistema de Segurança (SIS).   Ao atingir essa linha vermelha superior, o sistema atua de forma automática executando o ShutDown da Planta (desarme de emergência).   
 
@@ -120,7 +122,8 @@ Nível B — Nível alto de alarme (Alarme de Alerta/Ação do Operador):Fica na
 
 Níveis C e D — Nível de controle (Faixa de Operação Normal):Compreendem a faixa entre os limites operacionais normalizados controlados pelo DCS (Comportamento Normal / Valores de Processo).   A malha de controle regulatório atua dentro desses limites superior (C) e inferior (D) para manter a variável no ponto de ajuste (setpoint).  
 
-(5)
+### Questão 5
+
 Os Safe PLCs são programados normalmente nas linguagens da IEC 61131-3, e o Ladder (LD) é amplamente utilizado, assim como FBD (diagrama de blocos de função). Os fabricantes de CLPs de segurança (Siemens S7-1500F, Rockwell GuardLogix, HIMA, Pilz, entre outros) oferecem Ladder e FBD com bibliotecas de blocos certificados, e a própria IEC 61511 recomenda linguagens de variabilidade limitada, como LD e FBD, para aplicações de segurança. Dizer que “nunca” são programados em ladder é, portanto, incorreto.
 
 Análise das demais (verdadeiras):
@@ -134,7 +137,7 @@ Análise das demais (verdadeiras):
 (d) Verdadeira: é comum haver arquiteturas redundantes, como 1oo2 e 2oo3 (TMR, redundância modular tripla).
 
 
-(6)
+### Questão 6
 
 (a) A diferença arquitetural fundamental está na distribuição do processamento. No CLP, a lógica é executada em uma CPU central, e as remotas de I/O apenas coletam e enviam sinais. No SDCD, o processamento é distribuído entre vários controladores (estações de processo) interligados por rede, de modo que a falha ou a manutenção de um nó não paralisa os demais, e a base de dados e a IHM são integradas ao sistema.
 
