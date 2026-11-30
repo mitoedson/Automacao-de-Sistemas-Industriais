@@ -55,11 +55,9 @@ O controlador lógico programável (CLP) é muitas vezes chamado de cérebro de 
 (e) Nunca são utilizados em plantas Petroquímicas.
 
 
----
+## Respostas
 
-Respostas:
-
-(1)
+### Questão 1
 
 A alternativa verdadeira é a b. Cartões analógicos funcionam frequentemente com o padrão elétrico 4 a 20 mA.
 
@@ -76,7 +74,7 @@ Por que as outras estão incorretas?
 • e: Eles não são idênticos; existem variações nos tipos de sinal (tensão vs. corrente), faixas de trabalho e resoluções.
 
 
-(2)
+### Questão 2
 
 A alternativa falsa é a c. São equipamentos industriais robustos e possuidores de grandes (Tb) memórias para programação.
 
@@ -92,7 +90,7 @@ Por que as outras são verdadeiras?
 
 • e: Existem desde micro-CLPs com menos de 10 pontos de E/S (I/O) e poucos KB de memória até CLPs de grande porte com milhares de I/Os e módulos expansíveis de memória.
 
-(3)
+### Questão 3
 
 A melhor analogia é a e. Sentidos (visão, audição, tato e paladar) - pois são as entradas e saídas que trocam informações com os sensores e atuadores de campo interpretando e atuando no processo.
 
@@ -109,7 +107,7 @@ Por que as outras estão incorretas?
 • d: A retenção de dados históricos e variáveis de processos anteriores é feita pelas memórias RAM/Flash da CPU, e não pelos cartões de interface.
 
 
-(4)
+### Questão 4
 
 A alternativa correta é a b. Trata-se de processo de ligação entre os contatos de vários dispositivos, pelo qual as posições de operação desses dispositivos são dependentes umas das outras. Através do intertravamento, evita-se a ligação de certos dispositivos antes que os outros permitam essa ligação.
 
