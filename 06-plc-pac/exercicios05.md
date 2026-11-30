@@ -35,13 +35,17 @@ A mesma sequência pode ser feita com lógica ladder. Supondo que “A” corres
 
 (a) As portas lógicas não podem ser representadas em linguagem Ladder uma vez que possuem níveis de tensão não compatíveis com níveis lógicos do CLP (5 Vdc ou 15 Vdc).
 
-(b)![alt text](image-2.png)
+(b)<br>
+![alt text](image-2.png)
 
-(c)![alt text](image-3.png)
+(c)<br>
+![alt text](image-3.png)
 
-(d)![alt text](image-4.png)
+(d)<br>
+![alt text](image-4.png)
 
-(e)![alt text](image-5.png)
+(e)<br>
+![alt text](image-5.png)
 
 
 
@@ -66,7 +70,7 @@ Qual é a alternativa falsa sobre linguagens de programação de CLPs
 
 (c) A linguagem ladder se presta bem a intertravamentos.
 
-(d) Não é possível realizar sequencias claras e repetitivas(por exemplo maquina de estados) com a linguagem ladder.
+(d) Não é possível realizar sequencias claras e repetitivas (por exemplo maquina de estados) com a linguagem ladder.
 
 (e) A linguagem SFC é conveniente quando se tem uma sequencia clara e repetitiva.
 
