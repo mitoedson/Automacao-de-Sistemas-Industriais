@@ -129,22 +129,15 @@ Os Safe PLCs são programados normalmente nas linguagens da IEC 61131-3, e o Lad
 Análise das demais (verdadeiras):
 
 (a) Verdadeira: Safe PLCs são projetados e certificados para SIL 3 (IEC 61508), e é essa a faixa típica de aplicação.<br>
-
 (b) Verdadeira: o autodiagnóstico contínuo (watchdog, comparação entre canais, testes de memória e de I/O) é característica central, para detectar falhas perigosas e aumentar a cobertura de diagnóstico (DC).<br>
-
 (c) Verdadeira: a função do Safe PLC é segurança e disponibilidade (levar o processo a estado seguro e evitar paradas espúrias), e não otimizar o controle regulatório, que cabe ao BPCS (CLP/SDCD).<br>
-
 (d) Verdadeira: é comum haver arquiteturas redundantes, como 1oo2 e 2oo3 (TMR, redundância modular tripla).
 
 
 ### Questão 6
 
-(a) A diferença arquitetural fundamental está na distribuição do processamento. No CLP, a lógica é executada em uma CPU central, e as remotas de I/O apenas coletam e enviam sinais. No SDCD, o processamento é distribuído entre vários controladores (estações de processo) interligados por rede, de modo que a falha ou a manutenção de um nó não paralisa os demais, e a base de dados e a IHM são integradas ao sistema.
-
-(b) Falsa: CLPs também possuem versões redundantes (CPU, fonte e rede redundantes), então a redundância não é exclusiva do SDCD.
-
-(c) Falsa: o SDCD é, em geral, mais caro que o CLP, não mais barato, e seu hardware é robusto, de nível industrial.
-
-(d) Verdadeira como afirmação, mas não é diferença: é uma característica comum aos dois, e a pergunta pede o que os distingue.
-
+(a) A diferença arquitetural fundamental está na distribuição do processamento. No CLP, a lógica é executada em uma CPU central, e as remotas de I/O apenas coletam e enviam sinais. No SDCD, o processamento é distribuído entre vários controladores (estações de processo) interligados por rede, de modo que a falha ou a manutenção de um nó não paralisa os demais, e a base de dados e a IHM são integradas ao sistema.<br>
+(b) Falsa: CLPs também possuem versões redundantes (CPU, fonte e rede redundantes), então a redundância não é exclusiva do SDCD.<br>
+(c) Falsa: o SDCD é, em geral, mais caro que o CLP, não mais barato, e seu hardware é robusto, de nível industrial.<br>
+(d) Verdadeira como afirmação, mas não é diferença: é uma característica comum aos dois, e a pergunta pede o que os distingue.<br>
 (e) Falsa: a troca de cartões a quente (hot swap) também existe em CLPs de médio e grande porte, portanto não é exclusiva do SDCD.
