@@ -108,7 +108,6 @@ B.  Layout de posição fixa<br>
 C. Layout celular<br>
 D. Layout por produto
 
----
 
 ## Respostas: 
 
