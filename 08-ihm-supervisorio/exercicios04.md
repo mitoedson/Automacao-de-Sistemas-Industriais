@@ -5,8 +5,8 @@
 
 (a) Os Supervisórios foram criados para supervisão e controle de quantidades elevadas de variáveis de entrada e saída digitais e analógicas distribuídas.
 <p>(b) Os Supervisórios são menos dependentes do hardware que as IHMs.
-<p>(c) Os Supervisórios  possuem os mesmos recursos que as IHMs.
-<p>(d) Os Supervisórios  em geral possuem maiores e melhores recursos gráficos.
+<p>(c) Os Supervisórios possuem os mesmos recursos que as IHMs.
+<p>(d) Os Supervisórios em geral possuem maiores e melhores recursos gráficos.
 <p>(e) Os Supervisórios podem lidar com armazenamento de dados.
 
 ### Questão 2 - Qual a alternativa falsa sobre as potencialidades da aquisição de dados por meio dos sistemas SCADA (Supervisórios) 
@@ -35,7 +35,7 @@
 
 ### Questão 5 - Qual não é uma aplicação típica para IHMs?
 
-(a) Operações que envolvem muitos processos e ou máquinas
+(a) Operações que envolvem muitos processos e/ou máquinas
 <p>(b) Visualização de dados de processo da máquina
 <p>(c) Visualização de dados dos motores e/ou equipamentos de uma linha de produção.
 <p>(d) Visualização de alarmes gerados por alguma condição anormal do sistema.
@@ -45,7 +45,7 @@
 ### Questão 6 - Sobre as similaridades entre IHMs e SCADAS (Supervisório) assinale a alternativa que está errada.
 
 (a) Requerem as mesmas competências para serem desenvolvidos.
-<p>(b) Têm basicamente o mesmo proposito.
+<p>(b) Têm basicamente o mesmo propósito.
 <p>(c) Construídos com componentes fundamentalmente diferentes.
 <p>(d) Podem prover o mesmo tipo de visualização e controle.
 <p>(e) Podem ser construídos com as mesmas ferramentas de desenvolvimento.
@@ -127,6 +127,7 @@ Análise das alternativas
 No contexto típico de questões sobre similaridades entre IHMs e sistemas SCADA, ressalta-se que ambos compartilham elementos básicos de interface e arquitetura de automação (como telas gráficas, objetos de animação, tags vinculadas a variáveis de CLP/controladores, alarmes, comandos e drivers/protocolos de comunicação), ainda que escalem de forma distinta (painel embarcado/dedicado versus estação/servidor em rede).
 
 Análise das alternativas
+
 (a) Correta (dentro da lógica da questão): O desenvolvimento de telas, organização de informações operacionais, associação de tags, tratamento de alarmes e lógica de interação com o processo apoia-se em competências semelhantes de engenharia de automação e design de interface.
 
 (b) Correta: Ambos têm o propósito fundamental de permitir a interação entre o operador humano e o processo industrial — monitorando estados e enviando comandos ou ajustes.
