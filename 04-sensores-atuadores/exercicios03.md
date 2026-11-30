@@ -80,11 +80,10 @@ e posicionamento.
 <p>(d) Os atuadores Pneumáticos usam ar comprimido, ideais para tarefas rápidas e com boa força, como garras e cilindros.
 <p>(e) Os atuadores Hidráulicos são excelentes para grandes cargas e força, comuns em máquinas pesadas.
 
----
 
-Respostas: 
+## Respostas: 
 
-(1)
+### Questão 1
 
 c. Os sensores não controlam processos. Eles detectam e medem grandezas físicas (presença, posição, temperatura etc.) e enviam um sinal ao controlador, como um CLP. É o controlador que processa essa informação e decide a ação, comandando os atuadores.
 
@@ -96,9 +95,11 @@ d) Sensores indutivos detectam metais, inclusive em esteiras, pois atuam por cam
 e) Sensores indutivos só respondem a materiais metálicos, então não servem para plásticos.
 
 
-(2)
+### Questão 2
 
-a. Reed Switch é o mais adequado: ele é uma ampola de vidro selada com duas lâminas ferromagnéticas que se fecham quando um ímã passa perto. Como o contato é feito dentro da ampola e o acionamento é magnético, poeira, sujeira e umidade não interferem. Cada passagem de ímã gera um pulso, e a frequência desses pulsos indica a velocidade da esteira. Como os ímãs já estão presos à esteira, o sensor se encaixa naturalmente no problema.
+![alt text](image-1.png)
+
+Alternativa a. Reed Switch é o mais adequado: ele é uma ampola de vidro selada com duas lâminas ferromagnéticas que se fecham quando um ímã passa perto. Como o contato é feito dentro da ampola e o acionamento é magnético, poeira, sujeira e umidade não interferem. Cada passagem de ímã gera um pulso, e a frequência desses pulsos indica a velocidade da esteira. Como os ímãs já estão presos à esteira, o sensor se encaixa naturalmente no problema.
 
 Por que as outras não servem tão bem:<br>
 b) Ópticos: a poeira suja a lente ou obstrui o feixe, causando falhas de leitura.<br>
@@ -110,9 +111,9 @@ A dica para esse tipo de questão: quando aparecem ímãs no enunciado, pense em
 
 
 
-(3)
+### Questão 3
 
-e. O que é um atuador: dispositivo que converte um sinal de comando em uma ação sobre o processo (movimento, vazão, calor etc.), ou seja, produz um efeito físico.
+A alternativa certa é a e. O que é um atuador: dispositivo que converte um sinal de comando em uma ação sobre o processo (movimento, vazão, calor etc.), ou seja, produz um efeito físico.
 
 Análise das alternativas:<br>
 a) Motor elétrico: atuador. Converte energia elétrica em movimento.<br>
@@ -121,9 +122,9 @@ c) Válvula on-off: atuador. Abre ou fecha a passagem do fluido.<br>
 d) Válvula proporcional: atuador. Regula a vazão de forma gradual.<br>
 e) Chave mecânica de contato: aqui está o ponto de atenção. Uma chave mecânica de contato (tipo fim de curso, botoeira) normalmente é considerada um sensor/dispositivo de entrada, pois detecta ou informa um estado e envia sinal ao controlador. Ela não é um atuador. Já um contator (chave eletromagnética) seria outra história, pois ele comuta cargas.
 
-(4)
+### Questão 4
 
-b. Por que encoders medem velocidade: o encoder gera pulsos a cada passagem de uma abertura do disco. Se você conta os pulsos ao longo do tempo (frequência dos pulsos), obtém a velocidade de rotação. Se conta o total de pulsos (ou lê o código absoluto), obtém a posição angular. É o mesmo princípio do exemplo da esteira com ímãs, só que com muito mais resolução. Por isso encoders são muito usados em motores com inversor de frequência, servomotores e robôs justamente para realimentar velocidade e posição.
+A alternativa certa é a b. Por que encoders medem velocidade: o encoder gera pulsos a cada passagem de uma abertura do disco. Se você conta os pulsos ao longo do tempo (frequência dos pulsos), obtém a velocidade de rotação. Se conta o total de pulsos (ou lê o código absoluto), obtém a posição angular. É o mesmo princípio do exemplo da esteira com ímãs, só que com muito mais resolução. Por isso encoders são muito usados em motores com inversor de frequência, servomotores e robôs justamente para realimentar velocidade e posição.
 
 Análise das alternativas:<br>
 a) Duvidosa/errada. Existe uma sacada aqui: o encoder óptico típico funciona sem contato mecânico entre o sensor e o disco (usa luz), mas a afirmação “faz medidas indiretas dispensando contatos mecânicos” é vaga e não é a descrição mais completa e precisa do que o encoder faz. Ela é uma “pegadinha” em relação à b.<br>
@@ -134,8 +135,9 @@ e) Errada. “Apenas velocidades” ignora o uso para posição.
 
 Dica: quando uma alternativa diz “apenas”, desconfie. Aqui, “apenas posição” e “apenas velocidade” são restrições que o encoder não tem, e a b é a única que reúne as duas aplicações.
 
-(5)
-d. O inversor de frequência varia a frequência (e a tensão) aplicada ao motor de indução, o que permite controlar a velocidade, em princípio de 0 a 100% da velocidade nominal (e até acima dela, com enfraquecimento de campo, dependendo do caso). Além disso, ele permite partida suave e controle do torque. A redação “parte e para” se refere à partida e parada do motor.
+### Questão 5
+
+A alternativa certa é a d. O inversor de frequência varia a frequência (e a tensão) aplicada ao motor de indução, o que permite controlar a velocidade, em princípio de 0 a 100% da velocidade nominal (e até acima dela, com enfraquecimento de campo, dependendo do caso). Além disso, ele permite partida suave e controle do torque. A redação “parte e para” se refere à partida e parada do motor.
 
 Por que as outras estão erradas:<br>
 a) “Nunca está presente em academias”: o “nunca” é um sinal de alerta. Esteiras ergométricas, por exemplo, usam controle eletrônico de velocidade do motor, e ventilação e bombas de piscina também podem usar inversores.<br>
@@ -146,8 +148,9 @@ e) “Está em todos os elevadores”: o “todos” também é sinal de alerta.
 Dica: assim como no caso do “apenas”, palavras como “nunca” e “todos” costumam indicar alternativas erradas. Sua cautela quanto aos elevadores foi o raciocínio certo.
 
 
-(6)
-d. Sensores de efeito Hall não têm partes móveis nem contato mecânico, então praticamente não sofrem desgaste. Eles têm vida útil longa, ao contrário do Reed Switch que conversamos antes. Dizer que possuem vida curta é falso.
+### Questão 6
+
+A alternativa errada é a d. Sensores de efeito Hall não têm partes móveis nem contato mecânico, então praticamente não sofrem desgaste. Eles têm vida útil longa, ao contrário do Reed Switch. Dizer que possuem vida curta é falso.
 
 As demais estão corretas:
 a) Materiais de baixa densidade e porosos, como espuma, absorvem as ondas sonoras em vez de refleti-las bem, e isso dificulta a detecção pelo sensor ultrassônico. Por isso, esse costuma ser tratado como uma limitação conhecida desses sensores, e a afirmação é considerada verdadeira nesse tipo de questão. Ela é um pouco forte ao dizer “não funcionam”, mas a ideia central está correta.<br>
@@ -155,9 +158,9 @@ b) Sensores indutivos podem ser afetados por campos eletromagnéticos intensos, 
 c) Sensores capacitivos detectam materiais não metálicos (plástico, vidro, madeira, líquidos).<br>
 e) Sensores fotoelétricos têm grande alcance, que pode chegar a dezenas de metros em barreiras, muito maior que os indutivos e capacitivos.
 
-(7)
+### Questão 7
 
-d. A palavra “apenas” deixa a afirmação falsa. Sensores capacitivos detectam materiais não metálicos (plástico, vidro, madeira, líquidos), mas também detectam metais, como vimos na Questão 1. Portanto, eles não se limitam a não metálicos.
+Alternativa errada é a d. A palavra “apenas” deixa a afirmação falsa. Sensores capacitivos detectam materiais não metálicos (plástico, vidro, madeira, líquidos), mas também detectam metais. Portanto, eles não se limitam a não metálicos.
 
 As demais estão corretas:<br>
 a) Em sensores ultrassônicos analógicos, a saída costuma ser proporcional ao tempo de eco, e portanto linear com a distância.<br>
@@ -165,9 +168,11 @@ b) Sensores indutivos não têm contato mecânico nem partes móveis, o que gara
 c) Sensores Hall também não têm partes móveis, então têm vida longa (o oposto do que a Questão 6 afirmava).<br>
 e) Sensores fotoelétricos têm resposta muito rápida, pois a detecção é feita pela luz.
 
-(8)
+### Questão 8
 
-d. Ssensor de efeito Hall não é constituído de uma bobina magnética energizada. Ele é feito de um elemento semicondutor (uma pastilha fina) percorrido por corrente. Quando um campo magnético (de um ímã, por exemplo) atravessa esse elemento perpendicularmente, surge uma pequena tensão transversal, chamada tensão Hall. Ou seja, o sensor detecta o campo magnético externo e não gera um campo por bobina. Quem usa bobina é o sensor indutivo.
+![Sensor de efeito Hall WEG](image.png)
+
+A alternativa errada é a d. Sensor de efeito Hall não é constituído de uma bobina magnética energizada. Ele é feito de um elemento semicondutor (uma pastilha fina) percorrido por corrente. Quando um campo magnético (de um ímã, por exemplo) atravessa esse elemento perpendicularmente, surge uma pequena tensão transversal, chamada tensão Hall. Ou seja, o sensor detecta o campo magnético externo e não gera um campo por bobina. Quem usa bobina é o sensor indutivo.
 
 As demais estão corretas:
 a) Descreve bem o princípio dos fotoelétricos: emissor e receptor posicionados de modo que o objeto bloqueie (barreira ou por interrupção) ou reflita (difuso ou retrorrefletivo) o feixe.<br>
@@ -178,9 +183,9 @@ e) Descreve o princípio do tempo de voo do ultrassônico: pulsos excitam um tra
 Dica: nessa questão, a pegadinha é trocar o princípio de um sensor pelo de outro. Fixe a associação: indutivo = bobina, Hall = semicondutor + campo magnético.
 
 
-(9)
+### Questão 9
 
-a. Atuadores elétricos oferecem alta precisão e excelente controle (posição, velocidade e torque), e não baixa precisão. Além disso, são muito utilizados na indústria, não o contrário. Servomotores e motores de passo, por exemplo, são a base de robôs, máquinas CNC e sistemas de posicionamento. A alternativa b diz exatamente o oposto da “a” e está correta.
+A alternativa a é falsa. Atuadores elétricos oferecem alta precisão e excelente controle (posição, velocidade e torque), e não baixa precisão. Além disso, são muito utilizados na indústria, não o contrário. Servomotores e motores de passo, por exemplo, são a base de robôs, máquinas CNC e sistemas de posicionamento. A alternativa b diz exatamente o oposto da “a” e está correta.
 
 As demais estão corretas:<br>
 c) Atuadores hidráulicos usam fluido (normalmente óleo) sob pressão.<br>
