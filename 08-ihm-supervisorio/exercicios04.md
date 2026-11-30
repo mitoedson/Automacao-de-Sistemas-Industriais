@@ -3,19 +3,6 @@
 
 ### Questão 1 - Assinale a alternativa que está errada no que tange aos sistemas Supervisórios.
 
-(a.
-Os Supervisórios foram criados para supervisão e controle de quantidades elevadas de variáveis de entrada e saída digitais e analógicas distribuídas.
-
-
-Questão 1
-Resposta salva
-Vale 1,00 ponto(s).
-Marcar questão
-Texto da questão
-Assinale a alternativa que está errada no que tange aos sistemas Supervisórios.
-
-Questão 1Escolha uma opção:
-
 (a) Os Supervisórios foram criados para supervisão e controle de quantidades elevadas de variáveis de entrada e saída digitais e analógicas distribuídas.
 <p>(b) Os Supervisórios são menos dependentes do hardware que as IHMs.
 <p>(c) Os Supervisórios  possuem os mesmos recursos que as IHMs.
