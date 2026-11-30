@@ -16,7 +16,7 @@
 
 ### Questão 2 - Em relação às entradas analógicas de um CLP, é correto afirmar que: 
 
-(a) Utilizam sinais elétricos que podem ser de tensão ou corrente, geralmente nos valores de O a 10 Vcc e 4 a 20 mA, respectivamente;
+(a) Utilizam sinais elétricos que podem ser de tensão ou corrente, geralmente nos valores de 0 a 10 Vcc e 4 a 20 mA, respectivamente;
 
 (b) Necessitam de um conversor de sinais digitais para analógicos (DAC) no módulo de entrada;
 
